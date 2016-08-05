@@ -12,3 +12,5 @@
 * [UserAPI](https://github.com/liyiorg/weixin-popular/wiki/UserAPI) 用户管理
 * [ShorturlAPI](https://github.com/liyiorg/weixin-popular/wiki/ShorturlAPI) 长链接转短链接
 * [TicketAPI](https://github.com/liyiorg/weixin-popular/wiki/TicketAPI) JSAPI ticket
+## 其它
+* [TokenUtils](https://github.com/moyq5/weixin-popular/wiki/TokenUtils) 授权令牌自动刷新
