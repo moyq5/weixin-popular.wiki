@@ -35,6 +35,7 @@ weixin-popular 包括微信公众平台基础API与支付API,提供便捷的API�
 * [设置API HttpClient 请求池大小](https://github.com/liyiorg/weixin-popular/wiki/设置API HttpClient 请求池大小)
 * [设置API MCH KeyStore](https://github.com/liyiorg/weixin-popular/wiki/设置API MCH KeyStore)
 * [排除重复的异步通知](https://github.com/liyiorg/weixin-popular/wiki/排除重复的异步通知)
+* [授权令牌自动刷新](https://github.com/moyq5/weixin-popular/wiki/TokenUtils) @Moyq5
 
 ## 参考资料
 * [微信公众平台开发者文档](http://mp.weixin.qq.com/wiki/index.php)
